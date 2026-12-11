@@ -16,6 +16,53 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "ApiServiceCX",
+        "printedName": "ApiServiceCX",
+        "declKind": "Class",
+        "usr": "s:22QuestionProCXFramework12ApiServiceCXC",
+        "mangledName": "$s22QuestionProCXFramework12ApiServiceCXC",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "AccessControl",
+          "Custom"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "QuestionProCallbackDelegate",
         "printedName": "QuestionProCallbackDelegate",
         "children": [
@@ -1820,6 +1867,43 @@
             "moduleName": "QuestionProCXFramework"
           },
           {
+            "kind": "Var",
+            "name": "NOTIFICATION",
+            "printedName": "NOTIFICATION",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(QuestionProCXFramework.InterceptType.Type) -> QuestionProCXFramework.InterceptType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterceptType",
+                    "printedName": "QuestionProCXFramework.InterceptType",
+                    "usr": "s:22QuestionProCXFramework13InterceptTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "QuestionProCXFramework.InterceptType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterceptType",
+                        "printedName": "QuestionProCXFramework.InterceptType",
+                        "usr": "s:22QuestionProCXFramework13InterceptTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22QuestionProCXFramework13InterceptTypeO12NOTIFICATIONyA2CmF",
+            "mangledName": "$s22QuestionProCXFramework13InterceptTypeO12NOTIFICATIONyA2CmF",
+            "moduleName": "QuestionProCXFramework"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -2900,6 +2984,43 @@
             "declKind": "EnumElement",
             "usr": "s:22QuestionProCXFramework26InterceptSurveyLaunchEventO8EXCLUDEDyA2CmF",
             "mangledName": "$s22QuestionProCXFramework26InterceptSurveyLaunchEventO8EXCLUDEDyA2CmF",
+            "moduleName": "QuestionProCXFramework"
+          },
+          {
+            "kind": "Var",
+            "name": "COMPLETED",
+            "printedName": "COMPLETED",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(QuestionProCXFramework.InterceptSurveyLaunchEvent.Type) -> QuestionProCXFramework.InterceptSurveyLaunchEvent",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "InterceptSurveyLaunchEvent",
+                    "printedName": "QuestionProCXFramework.InterceptSurveyLaunchEvent",
+                    "usr": "s:22QuestionProCXFramework26InterceptSurveyLaunchEventO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "QuestionProCXFramework.InterceptSurveyLaunchEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InterceptSurveyLaunchEvent",
+                        "printedName": "QuestionProCXFramework.InterceptSurveyLaunchEvent",
+                        "usr": "s:22QuestionProCXFramework26InterceptSurveyLaunchEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22QuestionProCXFramework26InterceptSurveyLaunchEventO9COMPLETEDyA2CmF",
+            "mangledName": "$s22QuestionProCXFramework26InterceptSurveyLaunchEventO9COMPLETEDyA2CmF",
             "moduleName": "QuestionProCXFramework"
           },
           {
@@ -4291,7 +4412,7 @@
           {
             "kind": "Function",
             "name": "updateInterceptSurveyLaunchEvent",
-            "printedName": "updateInterceptSurveyLaunchEvent(interceptData:visitorId:)",
+            "printedName": "updateInterceptSurveyLaunchEvent(interceptData:visitorId:surveyType:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4309,11 +4430,18 @@
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "InterceptSurveyLaunchEvent",
+                "printedName": "QuestionProCXFramework.InterceptSurveyLaunchEvent",
+                "hasDefaultArg": true,
+                "usr": "s:22QuestionProCXFramework26InterceptSurveyLaunchEventO"
               }
             ],
             "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework8APIUtilsC32updateInterceptSurveyLaunchEvent13interceptData9visitorIdyAA0F0V_SStFZ",
-            "mangledName": "$s22QuestionProCXFramework8APIUtilsC32updateInterceptSurveyLaunchEvent13interceptData9visitorIdyAA0F0V_SStFZ",
+            "usr": "s:22QuestionProCXFramework8APIUtilsC32updateInterceptSurveyLaunchEvent13interceptData9visitorId10surveyTypeyAA0F0V_SSAA0fghI0OtFZ",
+            "mangledName": "$s22QuestionProCXFramework8APIUtilsC32updateInterceptSurveyLaunchEvent13interceptData9visitorId10surveyTypeyAA0F0V_SSAA0fghI0OtFZ",
             "moduleName": "QuestionProCXFramework",
             "static": true,
             "declAttributes": [
@@ -4510,1481 +4638,11 @@
         ]
       },
       {
-        "kind": "TypeDecl",
-        "name": "CacheUtils",
-        "printedName": "CacheUtils",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "getFromUserDefaults",
-            "printedName": "getFromUserDefaults(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[Swift.String : Any]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Dictionary",
-                    "printedName": "[Swift.String : Any]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "ProtocolComposition",
-                        "printedName": "Any"
-                      }
-                    ],
-                    "usr": "s:SD"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3keySDySSypGSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3keySDySSypGSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setIsSurveyCurrentlyVisible",
-            "printedName": "setIsSurveyCurrentlyVisible(value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC27setIsSurveyCurrentlyVisible5valueySb_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC27setIsSurveyCurrentlyVisible5valueySb_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getIsSurveyCurrentlyVisible",
-            "printedName": "getIsSurveyCurrentlyVisible()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC27getIsSurveyCurrentlyVisibleSbyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC27getIsSurveyCurrentlyVisibleSbyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setInterceptRulesForInterceptId",
-            "printedName": "setInterceptRulesForInterceptId(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Data",
-                "printedName": "Foundation.Data",
-                "usr": "s:10Foundation4DataV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC020setInterceptRulesForG2Id3key5valueySS_10Foundation4DataVtFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC020setInterceptRulesForG2Id3key5valueySS_10Foundation4DataVtFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "resetInterceptRulesForInterceptId",
-            "printedName": "resetInterceptRulesForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC022resetInterceptRulesForG2Id3keyySS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC022resetInterceptRulesForG2Id3keyySS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getInterceptRulesForInterceptId",
-            "printedName": "getInterceptRulesForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.Data?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC020getInterceptRulesForG2Id3key10Foundation4DataVSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC020getInterceptRulesForG2Id3key10Foundation4DataVSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setIntercepts",
-            "printedName": "setIntercepts(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Data",
-                "printedName": "Foundation.Data",
-                "usr": "s:10Foundation4DataV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC13setIntercepts3key5valueySS_10Foundation4DataVtFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC13setIntercepts3key5valueySS_10Foundation4DataVtFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getIntercepts",
-            "printedName": "getIntercepts(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.Data?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC13getIntercepts3key10Foundation4DataVSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC13getIntercepts3key10Foundation4DataVSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setCurrentInterceptId",
-            "printedName": "setCurrentInterceptId(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC21setCurrentInterceptId3key5valueySS_SStFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21setCurrentInterceptId3key5valueySS_SStFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getCurrentInterceptId",
-            "printedName": "getCurrentInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC21getCurrentInterceptId3keySSSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21getCurrentInterceptId3keySSSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getInterceptById",
-            "printedName": "getInterceptById(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.Data?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC16getInterceptById3key10Foundation4DataVSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC16getInterceptById3key10Foundation4DataVSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setDataMappings",
-            "printedName": "setDataMappings(dataMappings:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[QuestionProCXFramework.DataMappings]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DataMappings",
-                    "printedName": "QuestionProCXFramework.DataMappings",
-                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC15setDataMappings04dataH0ySayAA0gH0VG_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC15setDataMappings04dataH0ySayAA0gH0VG_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "appendDataMappings",
-            "printedName": "appendDataMappings(newMappings:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[QuestionProCXFramework.DataMappings]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DataMappings",
-                    "printedName": "QuestionProCXFramework.DataMappings",
-                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
-                  }
-                ],
-                "usr": "s:Sa"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[QuestionProCXFramework.DataMappings]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DataMappings",
-                    "printedName": "QuestionProCXFramework.DataMappings",
-                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC18appendDataMappings03newH0SayAA0gH0VGAH_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC18appendDataMappings03newH0SayAA0gH0VGAH_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "DiscardableResult",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getDataMapping",
-            "printedName": "getDataMapping()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[Swift.String : Swift.String]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Dictionary",
-                    "printedName": "[Swift.String : Swift.String]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:SD"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC14getDataMappingSDyS2SGSgyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14getDataMappingSDyS2SGSgyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getDataMappings",
-            "printedName": "getDataMappings()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[QuestionProCXFramework.DataMappings]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[QuestionProCXFramework.DataMappings]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DataMappings",
-                        "printedName": "QuestionProCXFramework.DataMappings",
-                        "usr": "s:22QuestionProCXFramework12DataMappingsV"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC15getDataMappingsSayAA0gH0VGSgyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC15getDataMappingsSayAA0gH0VGSgyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "mergeUserDataMappings",
-            "printedName": "mergeUserDataMappings(userMappings:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[QuestionProCXFramework.DataMappings]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[QuestionProCXFramework.DataMappings]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DataMappings",
-                        "printedName": "QuestionProCXFramework.DataMappings",
-                        "usr": "s:22QuestionProCXFramework12DataMappingsV"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC21mergeUserDataMappings04userI0SayAA0hI0VGSgSDyS2SG_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21mergeUserDataMappings04userI0SayAA0hI0VGSgSDyS2SG_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "updateDataMappingValue",
-            "printedName": "updateDataMappingValue(displayName:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC22updateDataMappingValue11displayName5valueSbSS_SStFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC22updateDataMappingValue11displayName5valueSbSS_SStFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "DiscardableResult",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getDataMappingValue",
-            "printedName": "getDataMappingValue(displayName:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getDataMappingValue11displayNameSSSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getDataMappingValue11displayNameSSSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setInterceptForInterceptId",
-            "printedName": "setInterceptForInterceptId(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC015setInterceptForG2Id3key5valueySS_SaySSGtFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC015setInterceptForG2Id3key5valueySS_SaySSGtFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getInterceptForInterceptId",
-            "printedName": "getInterceptForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sa"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC015getInterceptForG2Id3keySaySSGSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC015getInterceptForG2Id3keySaySSGSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getIntFromUserDefaults",
-            "printedName": "getIntFromUserDefaults(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.Int?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC22getIntFromUserDefaults3keySiSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC22getIntFromUserDefaults3keySiSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setToUserDefaults",
-            "printedName": "setToUserDefaults(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProtocolComposition",
-                "printedName": "Any"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC17setToUserDefaults3key5valueySS_yptFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC17setToUserDefaults3key5valueySS_yptFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getFromUserDefaults",
-            "printedName": "getFromUserDefaults(key:type:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "τ_0_0?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Metatype",
-                "printedName": "τ_0_0.Type",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_0_0"
-                  }
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3key4typexSgSS_xmtlFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3key4typexSgSS_xmtlFZ",
-            "moduleName": "QuestionProCXFramework",
-            "genericSig": "<τ_0_0>",
-            "sugared_genericSig": "<T>",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "resetIntUserDefaults",
-            "printedName": "resetIntUserDefaults(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC20resetIntUserDefaults3keyySS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC20resetIntUserDefaults3keyySS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getValueFromUserDefaults",
-            "printedName": "getValueFromUserDefaults(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Any?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProtocolComposition",
-                    "printedName": "Any"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC24getValueFromUserDefaults3keyypSgSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC24getValueFromUserDefaults3keyypSgSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getIsSurveyLaunched",
-            "printedName": "getIsSurveyLaunched(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getIsSurveyLaunched3keySbSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getIsSurveyLaunched3keySbSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setIsSurveyLaunched",
-            "printedName": "setIsSurveyLaunched(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC19setIsSurveyLaunched3key5valueySS_SbtFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19setIsSurveyLaunched3key5valueySS_SbtFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "clearUserDefaults",
-            "printedName": "clearUserDefaults(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC17clearUserDefaults3keyySS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC17clearUserDefaults3keyySS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "clearAllUserDefaults",
-            "printedName": "clearAllUserDefaults()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC20clearAllUserDefaultsyyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC20clearAllUserDefaultsyyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setIsSurveyLaunchedForInterceptId",
-            "printedName": "setIsSurveyLaunchedForInterceptId(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC33setIsSurveyLaunchedForInterceptId3key5valueySS_SbtFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33setIsSurveyLaunchedForInterceptId3key5valueySS_SbtFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getIsSurveyLaunchedForInterceptId",
-            "printedName": "getIsSurveyLaunchedForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC33getIsSurveyLaunchedForInterceptId3keySbSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33getIsSurveyLaunchedForInterceptId3keySbSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setScreenVisitCountForInterceptId",
-            "printedName": "setScreenVisitCountForInterceptId(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC33setScreenVisitCountForInterceptId3key5valueySS_SitFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33setScreenVisitCountForInterceptId3key5valueySS_SitFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "Custom"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getScreenVisitCountForInterceptId",
-            "printedName": "getScreenVisitCountForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC33getScreenVisitCountForInterceptId3keySiSS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33getScreenVisitCountForInterceptId3keySiSS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "Custom"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "resetScreenVisitCountForInterceptId",
-            "printedName": "resetScreenVisitCountForInterceptId(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC35resetScreenVisitCountForInterceptId3keyySS_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC35resetScreenVisitCountForInterceptId3keyySS_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "Custom"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setLastFetchTimestamp",
-            "printedName": "setLastFetchTimestamp()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC21setLastFetchTimestampyyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21setLastFetchTimestampyyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "isInterceptCacheValid",
-            "printedName": "isInterceptCacheValid()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC011isInterceptD5ValidSbyFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC011isInterceptD5ValidSbyFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setVisitorStatusForIntercept",
-            "printedName": "setVisitorStatusForIntercept(interceptId:status:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC28setVisitorStatusForIntercept11interceptId6statusySi_SStFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC28setVisitorStatusForIntercept11interceptId6statusySi_SStFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getVisitorStatusForIntercept",
-            "printedName": "getVisitorStatusForIntercept(interceptId:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC28getVisitorStatusForIntercept11interceptIdSSSgSi_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC28getVisitorStatusForIntercept11interceptIdSSSgSi_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setVisitorUUID",
-            "printedName": "setVisitorUUID(key:value:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC14setVisitorUUID3key5valueySS_SStFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14setVisitorUUID3key5valueySS_SStFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "Custom"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getVisitorUUID",
-            "printedName": "getVisitorUUID(key:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:22QuestionProCXFramework10CacheUtilsC14getVisitorUUID3keyS2S_tFZ",
-            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14getVisitorUUID3keyS2S_tFZ",
-            "moduleName": "QuestionProCXFramework",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "Custom"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:22QuestionProCXFramework10CacheUtilsC",
-        "mangledName": "$s22QuestionProCXFramework10CacheUtilsC",
-        "moduleName": "QuestionProCXFramework",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
         "declKind": "Import",
-        "moduleName": "QuestionProCXFramework",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "ApiServiceCX",
-        "printedName": "ApiServiceCX",
-        "declKind": "Class",
-        "usr": "s:22QuestionProCXFramework12ApiServiceCXC",
-        "mangledName": "$s22QuestionProCXFramework12ApiServiceCXC",
-        "moduleName": "QuestionProCXFramework",
-        "declAttributes": [
-          "AccessControl",
-          "Custom"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          }
-        ]
+        "moduleName": "QuestionProCXFramework"
       },
       {
         "kind": "Import",
@@ -6007,6 +4665,13 @@
         "kind": "Import",
         "name": "WebKit",
         "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "QuestionProCXFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
         "declKind": "Import",
         "moduleName": "QuestionProCXFramework"
       },
@@ -8003,6 +6668,34 @@
           },
           {
             "kind": "Function",
+            "name": "onNotificationEvent",
+            "printedName": "onNotificationEvent(eventName:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework0aB2CXC19onNotificationEvent9eventNameySS_tF",
+            "mangledName": "$s22QuestionProCXFramework0aB2CXC19onNotificationEvent9eventNameySS_tF",
+            "moduleName": "QuestionProCXFramework",
+            "declAttributes": [
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setQuestionProCallbackDelegate",
             "printedName": "setQuestionProCallbackDelegate(questionProCallbackDelegate:)",
             "children": [
@@ -8557,6 +7250,1446 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CacheUtils",
+        "printedName": "CacheUtils",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "getFromUserDefaults",
+            "printedName": "getFromUserDefaults(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3keySDySSypGSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3keySDySSypGSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIsSurveyCurrentlyVisible",
+            "printedName": "setIsSurveyCurrentlyVisible(value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC27setIsSurveyCurrentlyVisible5valueySb_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC27setIsSurveyCurrentlyVisible5valueySb_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIsSurveyCurrentlyVisible",
+            "printedName": "getIsSurveyCurrentlyVisible()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC27getIsSurveyCurrentlyVisibleSbyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC27getIsSurveyCurrentlyVisibleSbyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setInterceptRulesForInterceptId",
+            "printedName": "setInterceptRulesForInterceptId(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC020setInterceptRulesForG2Id3key5valueySS_10Foundation4DataVtFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC020setInterceptRulesForG2Id3key5valueySS_10Foundation4DataVtFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resetInterceptRulesForInterceptId",
+            "printedName": "resetInterceptRulesForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC022resetInterceptRulesForG2Id3keyySS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC022resetInterceptRulesForG2Id3keyySS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getInterceptRulesForInterceptId",
+            "printedName": "getInterceptRulesForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC020getInterceptRulesForG2Id3key10Foundation4DataVSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC020getInterceptRulesForG2Id3key10Foundation4DataVSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIntercepts",
+            "printedName": "setIntercepts(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC13setIntercepts3key5valueySS_10Foundation4DataVtFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC13setIntercepts3key5valueySS_10Foundation4DataVtFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIntercepts",
+            "printedName": "getIntercepts(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC13getIntercepts3key10Foundation4DataVSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC13getIntercepts3key10Foundation4DataVSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setCurrentInterceptId",
+            "printedName": "setCurrentInterceptId(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC21setCurrentInterceptId3key5valueySS_SStFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21setCurrentInterceptId3key5valueySS_SStFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCurrentInterceptId",
+            "printedName": "getCurrentInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC21getCurrentInterceptId3keySSSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21getCurrentInterceptId3keySSSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getInterceptById",
+            "printedName": "getInterceptById(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC16getInterceptById3key10Foundation4DataVSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC16getInterceptById3key10Foundation4DataVSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setDataMappings",
+            "printedName": "setDataMappings(dataMappings:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[QuestionProCXFramework.DataMappings]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataMappings",
+                    "printedName": "QuestionProCXFramework.DataMappings",
+                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC15setDataMappings04dataH0ySayAA0gH0VG_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC15setDataMappings04dataH0ySayAA0gH0VG_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "appendDataMappings",
+            "printedName": "appendDataMappings(newMappings:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[QuestionProCXFramework.DataMappings]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataMappings",
+                    "printedName": "QuestionProCXFramework.DataMappings",
+                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[QuestionProCXFramework.DataMappings]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataMappings",
+                    "printedName": "QuestionProCXFramework.DataMappings",
+                    "usr": "s:22QuestionProCXFramework12DataMappingsV"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC18appendDataMappings03newH0SayAA0gH0VGAH_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC18appendDataMappings03newH0SayAA0gH0VGAH_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getDataMapping",
+            "printedName": "getDataMapping()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC14getDataMappingSDyS2SGSgyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14getDataMappingSDyS2SGSgyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getDataMappings",
+            "printedName": "getDataMappings()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[QuestionProCXFramework.DataMappings]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[QuestionProCXFramework.DataMappings]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DataMappings",
+                        "printedName": "QuestionProCXFramework.DataMappings",
+                        "usr": "s:22QuestionProCXFramework12DataMappingsV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC15getDataMappingsSayAA0gH0VGSgyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC15getDataMappingsSayAA0gH0VGSgyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "mergeUserDataMappings",
+            "printedName": "mergeUserDataMappings(userMappings:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[QuestionProCXFramework.DataMappings]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[QuestionProCXFramework.DataMappings]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DataMappings",
+                        "printedName": "QuestionProCXFramework.DataMappings",
+                        "usr": "s:22QuestionProCXFramework12DataMappingsV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC21mergeUserDataMappings04userI0SayAA0hI0VGSgSDyS2SG_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21mergeUserDataMappings04userI0SayAA0hI0VGSgSDyS2SG_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateDataMappingValue",
+            "printedName": "updateDataMappingValue(displayName:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC22updateDataMappingValue11displayName5valueSbSS_SStFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC22updateDataMappingValue11displayName5valueSbSS_SStFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getDataMappingValue",
+            "printedName": "getDataMappingValue(displayName:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getDataMappingValue11displayNameSSSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getDataMappingValue11displayNameSSSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setInterceptForInterceptId",
+            "printedName": "setInterceptForInterceptId(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC015setInterceptForG2Id3key5valueySS_SaySSGtFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC015setInterceptForG2Id3key5valueySS_SaySSGtFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getInterceptForInterceptId",
+            "printedName": "getInterceptForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC015getInterceptForG2Id3keySaySSGSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC015getInterceptForG2Id3keySaySSGSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIntFromUserDefaults",
+            "printedName": "getIntFromUserDefaults(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC22getIntFromUserDefaults3keySiSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC22getIntFromUserDefaults3keySiSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setToUserDefaults",
+            "printedName": "setToUserDefaults(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC17setToUserDefaults3key5valueySS_yptFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC17setToUserDefaults3key5valueySS_yptFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getFromUserDefaults",
+            "printedName": "getFromUserDefaults(key:type:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Metatype",
+                "printedName": "τ_0_0.Type",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3key4typexSgSS_xmtlFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getFromUserDefaults3key4typexSgSS_xmtlFZ",
+            "moduleName": "QuestionProCXFramework",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resetIntUserDefaults",
+            "printedName": "resetIntUserDefaults(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC20resetIntUserDefaults3keyySS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC20resetIntUserDefaults3keyySS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getValueFromUserDefaults",
+            "printedName": "getValueFromUserDefaults(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC24getValueFromUserDefaults3keyypSgSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC24getValueFromUserDefaults3keyypSgSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIsSurveyLaunched",
+            "printedName": "getIsSurveyLaunched(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC19getIsSurveyLaunched3keySbSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19getIsSurveyLaunched3keySbSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIsSurveyLaunched",
+            "printedName": "setIsSurveyLaunched(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC19setIsSurveyLaunched3key5valueySS_SbtFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC19setIsSurveyLaunched3key5valueySS_SbtFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "clearUserDefaults",
+            "printedName": "clearUserDefaults(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC17clearUserDefaults3keyySS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC17clearUserDefaults3keyySS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "clearAllUserDefaults",
+            "printedName": "clearAllUserDefaults()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC20clearAllUserDefaultsyyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC20clearAllUserDefaultsyyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setIsSurveyLaunchedForInterceptId",
+            "printedName": "setIsSurveyLaunchedForInterceptId(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC33setIsSurveyLaunchedForInterceptId3key5valueySS_SbtFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33setIsSurveyLaunchedForInterceptId3key5valueySS_SbtFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getIsSurveyLaunchedForInterceptId",
+            "printedName": "getIsSurveyLaunchedForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC33getIsSurveyLaunchedForInterceptId3keySbSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33getIsSurveyLaunchedForInterceptId3keySbSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setScreenVisitCountForInterceptId",
+            "printedName": "setScreenVisitCountForInterceptId(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC33setScreenVisitCountForInterceptId3key5valueySS_SitFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33setScreenVisitCountForInterceptId3key5valueySS_SitFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getScreenVisitCountForInterceptId",
+            "printedName": "getScreenVisitCountForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC33getScreenVisitCountForInterceptId3keySiSS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC33getScreenVisitCountForInterceptId3keySiSS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resetScreenVisitCountForInterceptId",
+            "printedName": "resetScreenVisitCountForInterceptId(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC35resetScreenVisitCountForInterceptId3keyySS_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC35resetScreenVisitCountForInterceptId3keyySS_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLastFetchTimestamp",
+            "printedName": "setLastFetchTimestamp()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC21setLastFetchTimestampyyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC21setLastFetchTimestampyyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isInterceptCacheValid",
+            "printedName": "isInterceptCacheValid()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC011isInterceptD5ValidSbyFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC011isInterceptD5ValidSbyFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setVisitorStatusForIntercept",
+            "printedName": "setVisitorStatusForIntercept(interceptId:status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC28setVisitorStatusForIntercept11interceptId6statusySi_SStFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC28setVisitorStatusForIntercept11interceptId6statusySi_SStFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getVisitorStatusForIntercept",
+            "printedName": "getVisitorStatusForIntercept(interceptId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC28getVisitorStatusForIntercept11interceptIdSSSgSi_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC28getVisitorStatusForIntercept11interceptIdSSSgSi_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setVisitorUUID",
+            "printedName": "setVisitorUUID(key:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC14setVisitorUUID3key5valueySS_SStFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14setVisitorUUID3key5valueySS_SStFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getVisitorUUID",
+            "printedName": "getVisitorUUID(key:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework10CacheUtilsC14getVisitorUUID3keyS2S_tFZ",
+            "mangledName": "$s22QuestionProCXFramework10CacheUtilsC14getVisitorUUID3keyS2S_tFZ",
+            "moduleName": "QuestionProCXFramework",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:22QuestionProCXFramework10CacheUtilsC",
+        "mangledName": "$s22QuestionProCXFramework10CacheUtilsC",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -10707,6 +10840,197 @@
         "declAttributes": [
           "AccessControl",
           "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "InterceptEvent",
+        "printedName": "InterceptEvent",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InterceptEvent",
+                "printedName": "QuestionProCXFramework.InterceptEvent",
+                "usr": "s:22QuestionProCXFramework14InterceptEventV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:22QuestionProCXFramework14InterceptEventV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s22QuestionProCXFramework14InterceptEventV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "QuestionProCXFramework",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework14InterceptEventV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s22QuestionProCXFramework14InterceptEventV6encode2toys7Encoder_p_tKF",
+            "moduleName": "QuestionProCXFramework",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:22QuestionProCXFramework14InterceptEventV",
+        "mangledName": "$s22QuestionProCXFramework14InterceptEventV",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "InterceptNotification",
+        "printedName": "InterceptNotification",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "InterceptNotification",
+                "printedName": "QuestionProCXFramework.InterceptNotification",
+                "usr": "s:22QuestionProCXFramework21InterceptNotificationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:22QuestionProCXFramework21InterceptNotificationV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s22QuestionProCXFramework21InterceptNotificationV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "QuestionProCXFramework",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22QuestionProCXFramework21InterceptNotificationV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s22QuestionProCXFramework21InterceptNotificationV6encode2toys7Encoder_p_tKF",
+            "moduleName": "QuestionProCXFramework",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:22QuestionProCXFramework21InterceptNotificationV",
+        "mangledName": "$s22QuestionProCXFramework21InterceptNotificationV",
+        "moduleName": "QuestionProCXFramework",
+        "declAttributes": [
+          "AccessControl"
         ],
         "conformances": [
           {
@@ -14018,17 +14342,283 @@
     },
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Constants\/AppConstant.swift",
+      "kind": "StringLiteral",
+      "offset": 2586,
+      "length": 33,
+      "value": "\"com.questionpro.cxsdk.intercept\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Constants\/AppConstant.swift",
+      "kind": "StringLiteral",
+      "offset": 2656,
+      "length": 34,
+      "value": "\"com.questionpro.cxsdk.intercept.\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Constants\/AppConstant.swift",
       "kind": "FloatLiteral",
-      "offset": 3539,
+      "offset": 3757,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Utilities\/APIUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 5021,
+      "offset": 5070,
       "length": 1,
       "value": "0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "Dictionary",
+      "offset": 357,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "BooleanLiteral",
+      "offset": 438,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "Dictionary",
+      "offset": 883,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7420,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7481,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "StringLiteral",
+      "offset": 7572,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "StringLiteral",
+      "offset": 7632,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40652,
+      "length": 2,
+      "value": "27"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "FloatLiteral",
+      "offset": 40655,
+      "length": 5,
+      "value": "255.0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40669,
+      "length": 2,
+      "value": "51"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "FloatLiteral",
+      "offset": 40672,
+      "length": 5,
+      "value": "255.0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40685,
+      "length": 3,
+      "value": "128"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "FloatLiteral",
+      "offset": 40689,
+      "length": 5,
+      "value": "255.0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "FloatLiteral",
+      "offset": 40703,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40757,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40763,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 40788,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "StringLiteral",
+      "offset": 41031,
+      "length": 18,
+      "value": "\"chevron.backward\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41109,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41271,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41278,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41288,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41300,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "BooleanLiteral",
+      "offset": 41334,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41432,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41439,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41457,
+      "length": 2,
+      "value": "95"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41469,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "StringLiteral",
+      "offset": 41531,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 41629,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "StringLiteral",
+      "offset": 41966,
+      "length": 7,
+      "value": "\"xmark\""
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42033,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42203,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42210,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42220,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
+      "kind": "IntegerLiteral",
+      "offset": 42232,
+      "length": 2,
+      "value": "20"
     },
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Utilities\/CacheUtils.swift",
@@ -14036,258 +14626,6 @@
       "offset": 225,
       "length": 23,
       "value": "\"com.questionpro.cxsdk\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "Dictionary",
-      "offset": 332,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "BooleanLiteral",
-      "offset": 413,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "Dictionary",
-      "offset": 659,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "BooleanLiteral",
-      "offset": 7196,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "BooleanLiteral",
-      "offset": 7257,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "StringLiteral",
-      "offset": 7348,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "StringLiteral",
-      "offset": 7408,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32568,
-      "length": 2,
-      "value": "27"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "FloatLiteral",
-      "offset": 32571,
-      "length": 5,
-      "value": "255.0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32585,
-      "length": 2,
-      "value": "51"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "FloatLiteral",
-      "offset": 32588,
-      "length": 5,
-      "value": "255.0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32601,
-      "length": 3,
-      "value": "128"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "FloatLiteral",
-      "offset": 32605,
-      "length": 5,
-      "value": "255.0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "FloatLiteral",
-      "offset": 32619,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32673,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32679,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 32704,
-      "length": 2,
-      "value": "40"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "StringLiteral",
-      "offset": 32947,
-      "length": 18,
-      "value": "\"chevron.backward\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33025,
-      "length": 2,
-      "value": "12"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33187,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33194,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33204,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33216,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "BooleanLiteral",
-      "offset": 33250,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33348,
-      "length": 2,
-      "value": "50"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33355,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33373,
-      "length": 2,
-      "value": "95"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33385,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "StringLiteral",
-      "offset": 33447,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33545,
-      "length": 2,
-      "value": "14"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "StringLiteral",
-      "offset": 33882,
-      "length": 7,
-      "value": "\"xmark\""
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 33949,
-      "length": 2,
-      "value": "12"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 34119,
-      "length": 2,
-      "value": "40"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 34126,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 34136,
-      "length": 2,
-      "value": "20"
-    },
-    {
-      "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Managers\/QuestionProCX.swift",
-      "kind": "IntegerLiteral",
-      "offset": 34148,
-      "length": 2,
-      "value": "20"
     },
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Utilities\/LogUtils.swift",
@@ -14362,14 +14700,14 @@
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Models\/MobileVisitor.swift",
       "kind": "StringLiteral",
-      "offset": 3351,
+      "offset": 3846,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/prince\/StudioProjects\/questionpro\/pearl-cx\/iOS-SDK\/MobileCXFramework\/Models\/MobileVisitor.swift",
       "kind": "IntegerLiteral",
-      "offset": 4358,
+      "offset": 4853,
       "length": 3,
       "value": "100"
     },
